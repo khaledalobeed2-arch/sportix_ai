@@ -1,0 +1,13 @@
+{
+  "appId": "com.saraqeb.sportixai",
+  "appName": "SPORTIX AI",
+  "webDir": "dist",
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    }
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
