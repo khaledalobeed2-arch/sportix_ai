@@ -104,3 +104,5 @@ npm run build
 ```
 
 تم فحص صياغة Docker Compose، لكن Docker runtime لم يكن متاحاً في بيئة التطوير؛ يجب التحقق من `docker compose up --build` على جهاز يتوفر عليه Docker قبل النشر.
+#   s p o r t i x _ a i  
+ 
