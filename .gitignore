@@ -6,3 +6,16 @@ dist/
 !.env.example
 
 .DS_Store
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Frontend
+node_modules/
+dist/
+
+# Environment
+.env
+.env.*
+!.env.example
