@@ -1,4 +1,4 @@
-
+﻿
 import os
 from datetime import timedelta
 from pathlib import Path
@@ -33,12 +33,10 @@ if DEBUG:
     default_allowed_hosts += ",10.0.2.2"
 
 ALLOWED_HOSTS = [
-    host.strip()
-    for host in os.getenv(
-        "DJANGO_ALLOWED_HOSTS",
-        default_allowed_hosts
-    ).split(",")
-    if host.strip()
+    "localhost",
+    "127.0.0.1",
+    "10.0.2.2",
+    "sportix-ai.onrender.com",
 ]
 
 INSTALLED_APPS = [
@@ -211,8 +209,7 @@ CSRF_TRUSTED_ORIGINS = [
     origin.strip()
     for origin in os.getenv(
         "CSRF_TRUSTED_ORIGINS",
-        ""
-    ).split(",")
+        "https://sportix-ai.onrender.com").split(",")
     if origin.strip()
 ]
 
@@ -288,3 +285,5 @@ CHANNEL_LAYERS = (
         }
     }
 )
+
+
